@@ -8,7 +8,7 @@ author_profile: true
 
 ## 2026
 * **[X-PEC: eXplainable & eXecutable Pairwise Embedding Comparison](https://arxiv.org/pdf/2612.14257)**  
-**Mohammad Reza Ghasemi Madani**, Rina Carines Cabral, Joonho Paik, Kyungreem Han, Jey Han Lau, Soyeon Caren Han
+**Mohammad Reza Ghasemi Madani**, Rina Carines Cabral, Joonho Paik, Kyungreem Han, Jey Han Lau, Soyeon Caren Han  
 Preprint
 
 * **[Inclusion-of-Thoughts: Mitigating Preference Instability via Purifying the Decision Space](https://arxiv.org/abs/2504.02911)**  
