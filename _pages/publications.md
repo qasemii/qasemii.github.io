@@ -16,7 +16,7 @@ Preprint
 Preprint
 
 * **[EvoTool: Self-Evolving Tool-Use Policy Optimization in LLM Agents via Blame-Aware Mutation and Diversity-Aware Selection](https://aclanthology.org/2026.acl-long.2016.pdf)**  
-Shuo Yang, Soyeon Caren Han, Xueqi Ma, Yan Li, **Mohammad Reza Ghasemi Madani**, Eduard Hovy
+Shuo Yang, Soyeon Caren Han, Xueqi Ma, Yan Li, **Mohammad Reza Ghasemi Madani**, Eduard Hovy  
 Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (**ACL 2026**)
 
 ## 2025
