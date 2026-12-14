@@ -12,9 +12,7 @@ Greetings! I am Mohammad Reza Ghasemi Madani (Reza), a first-year Ph.D. student 
 
 # Latest news
 
-* _[04/02/2026]_ Just completed my pre-confirmation (progress check) at the University of Melbourne.
-
-* _[06/01/2026]_ **Inclusion-of-Thoughts** will be out soon. It is submitted to the ARR Jan cycle.
+* _[01/08/2026]_ Just completed my confirmation (progress check) at the University of Melbourne.
 
 * _[01/08/2025]_ I've officially started my PhD at the University of Melbourne. Looking forward to doing cool work!
 
